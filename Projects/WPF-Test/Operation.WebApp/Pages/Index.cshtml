@@ -1,0 +1,43 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Taschenrechner";
+}
+<body class="calculator">
+    <div class="calculator-container">
+
+        <div class="calculator-title">Taschenrechner</div>
+
+            <form method="post">
+                <div class="form-group">
+                    <label class="form-label" asp-for="X">Erste Zahl</label>
+                    <input class="form-input" asp-for="X" type="text" />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" asp-for="Y">Zweite Zahl</label>
+                    <input class="form-input" asp-for="Y" type="text" />
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" asp-for="selectedOperation">Operation</label>
+                    <select class="form-select" id="drpOperations" asp-for="selectedOperation">
+                        <option value="+">Plus</option>
+                        <option value="-">Minus</option>
+                        <option value="*">Multi</option>
+                        <option value="/">Divi</option>
+                    </select>
+                </div>
+
+                <button class="form-button" type="submit">Berechnen</button>
+            </form>
+
+            @if (Model.Result != 0 || (!string.IsNullOrEmpty(Model.selectedOperation)))
+            {
+                <div class="result-container">
+                    <strong>Ergebnis:</strong> @Model.Result
+                </div>
+            }
+
+    </div>
+</body>

@@ -1,0 +1,29 @@
+Clientsize:
+
+Height - 1000px
+Width - 1600px
+
+Calculated:
+
+Top Dock - 45px from Height
+Sidebar - 320px to 80px from Width
+
+
+
+Possibilites:
+
+Sidebar 80px - 1600px = 1520px
+Sidebar 320px - 1600px = 1280px
+
+
+
+
+Actual Sizes:
+
+opened sidebar
+MDI Container Client Width: 1515
+MDI Container Client Height: 950
+
+closed sidebar
+MDI Container Client Width: 1275
+MDI Container Client Height: 950

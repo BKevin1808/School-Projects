@@ -1,0 +1,29 @@
+﻿<Window x:Class="Operation.WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_Test"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+
+        <ComboBox HorizontalAlignment="Left" Margin="150,156,0,0" VerticalAlignment="Top" Width="120" Name="CB_Operations" SelectionChanged="CB_Operations_SelectionChanged" 
+                 SelectedValue="{Binding VMselectedOption, Mode=TwoWay}" 
+                 SelectedValuePath="Content">
+            <ComboBoxItem Name="cb1">+</ComboBoxItem>
+            <ComboBoxItem Name="cb2">-</ComboBoxItem>
+            <ComboBoxItem Name="cb3">*</ComboBoxItem>
+            <ComboBoxItem Name="cb4">/</ComboBoxItem>
+        </ComboBox>
+
+        <TextBlock HorizontalAlignment="Left" Margin="168,196,0,0" TextWrapping="Wrap" Text="x:" VerticalAlignment="Top"/>
+        <TextBlock HorizontalAlignment="Left" Margin="168,218,0,0" TextWrapping="Wrap" VerticalAlignment="Top"><Run Language="de-de" Text="y"/><Run Text=": "/></TextBlock>
+        <TextBox HorizontalAlignment="Left" Margin="191,194,0,0" TextWrapping="Wrap" Name="TextBox_x" Text="" VerticalAlignment="Top" Width="60" Height="18" TextChanged="TextBox_x_TextChanged"/>
+        <TextBox HorizontalAlignment="Left" Margin="191,217,0,0" TextWrapping="Wrap" Name="TextBox_y" Text="" VerticalAlignment="Top" Width="60" Height="18" TextChanged="TextBox_y_TextChanged"/>
+
+        <TextBlock HorizontalAlignment="Left" Margin="168,267,0,0" TextWrapping="Wrap" VerticalAlignment="Top"><Run Language="de-de" Text="E"/><Run Text=": "/></TextBlock>
+        <TextBox HorizontalAlignment="Left" Margin="191,267,0,0" TextWrapping="Wrap" Name="TextBox_E" Text="" VerticalAlignment="Top" Width="60" Height="18"/>
+
+    </Grid>
+</Window>

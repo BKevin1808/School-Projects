@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <ContainerRuntimeIdentifier>win-x64</ContainerRuntimeIdentifier>
+    <EnableSdkContainerDebugging>True</EnableSdkContainerDebugging>
+    <ContainerBaseImage>mcr.microsoft.com/dotnet/aspnet:8.0-nanoserver-1809</ContainerBaseImage>
+    <UserSecretsId>0ebc6440-bfdb-4afb-bf91-5e3bc878894a</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ContainerPort Include="8081" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNet.Mvc" Version="5.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Operation.Addition\Operation.Addition.csproj" />
+    <ProjectReference Include="..\Operation.Division\Operation.Division.csproj" />
+    <ProjectReference Include="..\Operation.Interfaces\Operation.Base.csproj" />
+    <ProjectReference Include="..\Operation.Multiplication\Operation.Multiplication.csproj" />
+    <ProjectReference Include="..\Operation.Subtraction\Operation.Subtraction.csproj" />
+  </ItemGroup>
+
+</Project>

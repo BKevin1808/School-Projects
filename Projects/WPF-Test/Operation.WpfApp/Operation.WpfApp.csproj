@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Operation.WpfApp</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Operation.Addition\Operation.Addition.csproj" />
+    <ProjectReference Include="..\Operation.Division\Operation.Division.csproj" />
+    <ProjectReference Include="..\Operation.Interfaces\Operation.Base.csproj" />
+    <ProjectReference Include="..\Operation.Multiplication\Operation.Multiplication.csproj" />
+    <ProjectReference Include="..\Operation.Subtraction\Operation.Subtraction.csproj" />
+  </ItemGroup>
+
+</Project>
